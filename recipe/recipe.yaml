@@ -11,7 +11,7 @@ source:
   sha256: 85140eedb9139b9fcba1ec6543e91263b80e63805617ab9225426527c1b0f2f2
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: python -m pip install . -vv --no-deps --no-build-isolation
   python:
@@ -27,10 +27,10 @@ requirements:
     - python >=${{ python_min }}
     - beautifulsoup4
     - ccflow >=0.5.2
-    - chatom >=0.2.10
+    - chatom >=0.2.16
     - croniter
     - csp >=0.9,<1
-    - csp-gateway >=2.5,<4
+    - csp-gateway >=3.1,<4
     - csp-adapter-discord
     - csp-adapter-slack
     - csp-adapter-symphony
